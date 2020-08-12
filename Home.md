@@ -9,3 +9,5 @@ public class HotSwappableAttribute : Attribute
 {
 }
 ```
+
+Note that hotswapping generic methods and methods in generic types is not supported for now as the Harmony library used for code generation currently doesn't fully support generics either. Also, adding methods/types is currently not supported though that might change in the future.
