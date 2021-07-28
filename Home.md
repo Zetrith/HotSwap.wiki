@@ -1,6 +1,7 @@
 ![](https://i.imgur.com/r1Y4Saa.png)
 
-The mod adds a _Hot Swap_ button to the ingame dev mode. After clicking it, all mod assemblies are searched for types with an attribute [HotSwappable]. The code of the methods within these types is then replaced with the one found in the assembly files. The attribute is searched by name, so you can just create your own one and not have to add any dependencies.
+The mod adds a _Hot Swap_ button to the ingame dev mode. After clicking it, all mod assemblies are searched for types with an attribute [HotSwappable]. The code of the methods within these types is then replaced with the one found in the assembly files on disk.  
+The attribute is searched by name, so you can just create your own one and not have to add any dependencies. It can be added during runtime.
 
 Here's the code for the attribute:
 ```
