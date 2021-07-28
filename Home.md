@@ -11,4 +11,6 @@ public class HotSwappableAttribute : Attribute
 }
 ```
 
-Note that hotswapping generic methods and methods in generic types is not supported for now as the Harmony library used for code generation currently doesn't fully support generics either. Also, adding new fields/methods/types is currently not supported though that might change in the future.
+Note that hotswapping generic methods and methods in generic types is not supported for now as the Harmony library used for code generation currently doesn't fully support generics either.  
+Also, adding new fields/methods/types is currently not supported though that might change in the future. Lambdas count as methods and adding new ones isn't currently supported. Existing ones should be editable though.  
+Very small methods might not be hotswappable due to inlining.
